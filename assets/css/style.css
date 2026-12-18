@@ -49,6 +49,12 @@ h3 { font-size: 1.3rem; }
 
 main { padding: 3rem 0 4rem; }
 
+/* Banner and title bands */
+main.has-banner, main.has-band { padding-top: 0; }
+.banner { background: url(../img/banner-tree.svg) right bottom / auto 100% no-repeat, linear-gradient(180deg, #f5f9f8 0%, var(--teal-light) 100%); padding: 3.5rem 0; border-bottom: 1px solid var(--line); }
+.page-band { background: url(../img/band-sprig.svg) right top / auto 100% no-repeat, linear-gradient(180deg, #f5f9f8 0%, var(--teal-light) 100%); border-bottom: 1px solid var(--line); padding: 2.4rem 0 1.8rem; margin-bottom: 1.5rem; }
+.page-band h1 { margin: 0; }
+
 /* Home */
 .hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 3rem; align-items: center; }
 .hero img { border-radius: 50%; aspect-ratio: 1; object-fit: cover; box-shadow: 0 10px 30px rgba(46, 82, 87, .2); }
@@ -58,7 +64,7 @@ main { padding: 3rem 0 4rem; }
 .button:hover { background: var(--teal); color: #fff; }
 .button.secondary { background: transparent; color: var(--teal-dark); border: 1px solid var(--teal-dark); }
 .button.secondary:hover { background: var(--teal-light); color: var(--teal-dark); }
-.funding { margin-top: 4rem; padding-top: 2.5rem; border-top: 1px solid var(--line); }
+.funding { margin-top: 3rem; }
 .funding .note { margin: 0; }
 .funders { list-style: none; padding: 0; margin: 1.25rem 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
 .funders a { display: block; height: 100%; padding: 1.1rem 1.2rem; background: var(--teal-light); border-radius: 10px; text-decoration: none; color: var(--ink); border: 1px solid transparent; }
@@ -111,6 +117,8 @@ address { font-style: normal; }
   .hero, .project, .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
   .hero img { max-width: 320px; margin: 0 auto; }
   .funders { grid-template-columns: 1fr 1fr; }
+  .banner { background-size: auto 55%, auto; padding: 2.5rem 0; }
+  .page-band { background-size: auto 80%, auto; padding: 1.8rem 0 1.4rem; }
   .member { grid-template-columns: 1fr; gap: 1rem; }
   .member img { width: 160px; height: 160px; }
 }

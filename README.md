@@ -18,6 +18,7 @@ Styles are in `assets/css/style.css` and images in `assets/img/`. The header and
 
 - **Add a lab member:** copy an `<article class="member">` block in `teams/index.html`, change the text, and add a square photo (about 600×600) to `assets/img/`.
 - **Add a paper:** copy an `<li>` in `publications/index.html` into the right list, newest first. Bold Han's name with `<b>Zhu H</b>`.
+- **Add a page:** also add its address to `sitemap.xml`, which lists the pages for search engines.
 
 ## Switching the domain from Squarespace
 

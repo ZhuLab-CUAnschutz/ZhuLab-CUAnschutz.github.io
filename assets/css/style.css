@@ -59,7 +59,7 @@ main { padding: 3rem 0 4rem; }
 .button.secondary { background: transparent; color: var(--teal-dark); border: 1px solid var(--teal-dark); }
 .button.secondary:hover { background: var(--teal-light); color: var(--teal-dark); }
 .funding { margin-top: 4rem; padding-top: 2.5rem; border-top: 1px solid var(--line); }
-.funding h2 { font-size: 1.5rem; margin-bottom: .2em; }
+.funding .note { margin: 0; }
 .funders { list-style: none; padding: 0; margin: 1.25rem 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
 .funders a { display: block; height: 100%; padding: 1.1rem 1.2rem; background: var(--teal-light); border-radius: 10px; text-decoration: none; color: var(--ink); border: 1px solid transparent; }
 .funders a:hover { border-color: var(--teal); color: var(--ink); }

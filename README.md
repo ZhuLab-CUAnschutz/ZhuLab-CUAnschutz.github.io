@@ -12,7 +12,7 @@ Plain HTML and CSS, with no build step: edit a file, commit, and GitHub Pages re
 | Publications | `publications/index.html` | `/publications/` |
 | Contact | `contact/index.html` | `/contact/` |
 
-Styles are in `assets/css/style.css` and images in `assets/img/`. Logo files: `logo-small.svg` (simplified mark, used in the header and for the favicons), `logo-mark.svg` (detailed mark), and `logo-full.svg` / `logo-full.png` (mark with wordmark; use the PNG in slides, since the SVG's text needs the Space Grotesk font). The header and footer are repeated on every page, so a change to either one must be made on all of them.
+Styles are in `assets/css/style.css` and images in `assets/img/`. Logo files: `logo-mark.svg` (detailed mark, used in the header), `logo-small.svg` (simplified mark, used for the favicons), and `logo-full.svg` / `logo-full.png` (mark with wordmark; use the PNG in slides, since the SVG's text needs the Space Grotesk font). The header and footer are repeated on every page, so a change to either one must be made on all of them.
 
 ## Common edits
 

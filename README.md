@@ -20,13 +20,12 @@ Styles are in `assets/css/style.css` and images in `assets/img/`. The header and
 - **Add a paper:** copy an `<li>` in `publications/index.html` into the right list, newest first. Bold Han's name with `<b>Zhu H</b>`.
 - **Add a page:** also add its address to `sitemap.xml`, which lists the pages for search engines.
 
-## Switching the domain from Squarespace
+## Hosting and domain
 
-1. On GitHub, open **Settings → Pages**, set **Source** to *Deploy from a branch*, and choose `main` and `/ (root)`.
-2. Check the site at the temporary `*.github.io` address.
-3. Where the domain is registered, set these DNS records, and remove the old Squarespace A and CNAME records:
-   - `A` records for `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-   - `CNAME` for `www` → `<github-username>.github.io`
-4. In **Settings → Pages**, set the custom domain to `www.zhulabcuanschutz.com`. Once the certificate is issued, tick **Enforce HTTPS**.
-5. Remove the `<meta name="robots" content="noindex">` line from every page and delete `robots.txt`, so search engines can index the site again.
-6. Cancel the Squarespace **website** plan, but keep the **domain** registration.
+- Repository: `ZhuLab-CUAnschutz/ZhuLab-CUAnschutz.github.io` (public). GitHub Pages publishes the `main` branch, root folder.
+- Custom domain: `www.zhulabcuanschutz.com`, set by the `CNAME` file. Keep that file; deleting it takes the site off the domain.
+- The domain is registered with Squarespace Domains. Its DNS records (Squarespace → Domains → DNS Settings → Custom records):
+  - `A` records for `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+  - `CNAME` for `www` → `zhulab-cuanschutz.github.io`
+  - `TXT` for `_github-pages-challenge-ZhuLab-CUAnschutz`: verifies the domain for the lab org on GitHub. Keep it.
+- `robots.txt` allows search engines and points to `sitemap.xml`.

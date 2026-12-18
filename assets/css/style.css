@@ -58,6 +58,13 @@ main { padding: 3rem 0 4rem; }
 .button:hover { background: var(--teal); color: #fff; }
 .button.secondary { background: transparent; color: var(--teal-dark); border: 1px solid var(--teal-dark); }
 .button.secondary:hover { background: var(--teal-light); color: var(--teal-dark); }
+.funding { margin-top: 4rem; padding-top: 2.5rem; border-top: 1px solid var(--line); }
+.funding h2 { font-size: 1.5rem; margin-bottom: .2em; }
+.funders { list-style: none; padding: 0; margin: 1.25rem 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.funders a { display: block; height: 100%; padding: 1.1rem 1.2rem; background: var(--teal-light); border-radius: 10px; text-decoration: none; color: var(--ink); border: 1px solid transparent; }
+.funders a:hover { border-color: var(--teal); color: var(--ink); }
+.funders strong { display: block; font-family: var(--font-head); font-size: 1.1rem; color: var(--teal-dark); }
+.funders span { display: block; font-size: .9rem; line-height: 1.45; color: var(--muted); margin-top: .25rem; }
 
 /* Team */
 .member { display: grid; grid-template-columns: 220px 1fr; gap: 2rem; padding: 2.5rem 0; border-bottom: 1px solid var(--line); }
@@ -103,6 +110,7 @@ address { font-style: normal; }
   .site-header { position: static; }
   .hero, .project, .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
   .hero img { max-width: 320px; margin: 0 auto; }
+  .funders { grid-template-columns: 1fr 1fr; }
   .member { grid-template-columns: 1fr; gap: 1rem; }
   .member img { width: 160px; height: 160px; }
 }
